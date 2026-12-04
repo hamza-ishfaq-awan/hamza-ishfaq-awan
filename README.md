@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I'm Hamza Ishfaq 👋</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hamza+Ishfaq;3%2B+Years+of+Experience;4%2B+Web+and+Mobile+Apps+Delivered" alt="Hi, I'm Hamza Ishfaq. 3+ years of experience. 4+ web and mobile apps delivered." />
+</p>
 <h3 align="center">Full Stack Engineer | Next.js · React · React Native · TypeScript · Node.js</h3>
 
 <p align="center">
