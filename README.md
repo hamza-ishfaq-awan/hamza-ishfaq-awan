@@ -36,7 +36,12 @@ Full-stack engineer with 3+ years of experience building web and mobile apps acr
 
 ### Full Stack Engineer (Part-time) · VideoMentum
 *Remote, Washington DC, US · Dec 2025 – Nov 2026*
-- Built web and mobile product features with React, Next.js, React Native and TypeScript
+- Implemented and deployed a self-hosted Stalwart email infrastructure on AWS, integrating Amazon SES as an SMTP relay and 
+Roundcube webmail for user inbox management and email communication; configured email forwarding and routing to enable 
+sub-admins to receive and monitor user emails directly in their inboxes.
+- Developed an adaptive video playback system with bandwidth-based quality detection, hover-triggered previews, slideshow 
+fallbacks, and viewport-based autoplay for mobile devices; built an admin panel to manage homepage content, ticker speed, 
+and video bandwidth thresholds
 
 ## 🚀 Projects
 *Professional work*
