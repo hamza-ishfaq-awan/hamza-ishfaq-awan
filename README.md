@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hamza+Ishfaq;3%2B+Years+of+Experience;4%2B+Web+and+Mobile+Apps+Delivered" alt="Hi, I'm Hamza Ishfaq. 3+ years of experience. 10+ web and mobile apps delivered." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hamza+Ishfaq;3%2B+Years+of+Experience;10%2B+Web+and+Mobile+Apps+Delivered" alt="Hi, I'm Hamza Ishfaq. 3+ years of experience. 10+ web and mobile apps delivered." />
 </p>
 <h3 align="center">Full Stack Engineer | Next.js · React · React Native · TypeScript · Node.js</h3>
 
@@ -29,7 +29,7 @@ Full-stack engineer with 3+ years of experience building web and mobile apps acr
 
 ### Full Stack Engineer · Ingenetic Lab
 *Islamabad, Pakistan · Aug 2023 – Oct 2026*
-- Built and delivered 10+ web and mobile apps for real estate, fintech and fitness clients
+- Built and delivered 4+ web and mobile apps for real estate, fintech and fitness clients
 - Owned login, subscription and payment features, from screens to APIs
 - Worked directly with clients to turn requirements into shipped features
 - Deployed a self-hosted email server on AWS Lightsail with Amazon SES relay and Roundcube webmail
