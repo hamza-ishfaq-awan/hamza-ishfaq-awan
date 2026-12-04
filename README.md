@@ -1,16 +1,87 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Hamza Ishfaq 👋</h1>
+<h3 align="center">Full Stack Engineer | Next.js · React · React Native · TypeScript · Node.js</h3>
 
-<!--
-**hamza-ishfaq-awan/hamza-ishfaq-awan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://linkedin.com/in/hamza-ishfaq-awan">LinkedIn</a> •
+  <a href="mailto:hamzaishfaq889@gmail.com">Email</a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Full-stack engineer with 3+ years of experience building web and mobile apps across real estate analytics, fitness and fintech. I ship features end to end, including authentication, subscriptions and payment integrations.
+
+## 🛠️ Tech Stack
+
+| Area | Technologies |
+|---|---|
+| **Languages** | JavaScript, TypeScript, HTML, CSS |
+| **Frontend** | React, Next.js (App Router, SSR, SSG, ISR, Server Components, Server Actions) |
+| **Mobile** | React Native, Expo, Expo Router |
+| **UI** | Tailwind CSS, shadcn/ui, Radix UI, Chakra UI |
+| **State & Forms** | TanStack Query, Zustand, Redux Toolkit, Context API, React Hook Form, Zod |
+| **Backend** | Node.js, Express, REST APIs |
+| **Database** | MongoDB, Prisma |
+| **DevOps** | Git, GitHub, AWS (Lightsail, SES), PM2, IIS |
+
+## 💼 Experience
+
+### Full Stack Engineer · Ingenetic Lab
+*Islamabad, Pakistan · Aug 2023 – Oct 2026*
+- Built and delivered 4+ web and mobile apps for real estate, fintech and fitness clients
+- Owned login, subscription and payment features, from screens to APIs
+- Worked directly with clients to turn requirements into shipped features
+- Deployed a self-hosted email server on AWS Lightsail with Amazon SES relay and Roundcube webmail
+
+### Full Stack Engineer (Part-time) · VideoMentum
+*Remote, Washington DC, US · Dec 2025 – Nov 2026*
+- Built web and mobile product features with React, Next.js, React Native and TypeScript
+
+## 🚀 Projects
+*Professional work*
+
+### 🏠 Reimeter: Real Estate Analytics Platform
+> Property analytics dashboard for investors and brokers
+- Led frontend development, with a modular, accessible component library
+- Dashboards for Market Insights, Property Analysis, Saved Reports and Playbooks
+- MAO and ARV calculators, and a Repair Estimator with itemized costs and ROI projections
+- Buyer matching, Mapbox property search and comparables visualization
+- PDF report exports and real-time WebSocket updates
+- Signup, OTP, password reset and billing flows
+- Defined APIs with backend teams (Express, Prisma, MongoDB, ATTOM)
+
+`Next.js` `TypeScript` `Mapbox` `WebSockets`
+
+### 💳 Insta Tap: Digital Business Cards
+> Full-stack card platform, built single-handedly
+- Templates (DarkMesh, PurpleCurve, RoundedProfile) with live preview
+- Cloudinary image uploads
+- QR codes, Web Share API, vCard downloads and CSV contact export
+- Physical card ordering flow
+- Admin console for users, orders and templates
+- Clerk authentication with protected routes
+
+`Next.js` `TypeScript` `Prisma` `MongoDB` `Clerk` `Cloudinary` `next-safe-action`
+
+### 🏃 Momentum: Fitness Challenge App
+> Mobile app with a built-in crypto wallet
+- Background location tracking for walking and running sessions
+- Timed challenge phases with voice announcements and pace warnings
+- Email login and Ethereum wallet onboarding through Privy
+- Send, receive and staking features
+
+`React Native` `Expo Router` `React Query` `Privy`
+
+### 🍽️ Mealtyme: Meal Planning App
+> Subscription-based mobile app
+- Recipe search with dietary and allergy filters, saved recipes and grocery cart
+- Stripe checkout with Apple Pay and Google Pay
+- Clerk authentication
+- Offline support, network monitoring and persisted session state
+
+`React Native` `Expo` `Clerk` `Stripe` `React Query` `Redux Persist`
+
+## 🎓 Education
+**Bachelor's in Information Technology**, Bahauddin Zakariya University (2019 – 2023) · CGPA 3.51/4.00
+
+## 📫 Let's Connect
+[LinkedIn](https://linkedin.com/in/hamza-ishfaq-awan) · [hamzaishfaq889@gmail.com](mailto:hamzaishfaq889@gmail.com)
